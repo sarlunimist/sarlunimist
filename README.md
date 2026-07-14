@@ -77,13 +77,9 @@ Actualmente me interesa aprender:
 
 * React
 * TypeScript
-* Node.js
-* APIs REST
-* Buenas prácticas de desarrollo
 * Optimización del rendimiento web
 
 ---
-
 # 💡 Mi forma de trabajar
 
 Cuando desarrollo un proyecto intento seguir algunos principios:
@@ -92,8 +88,6 @@ Cuando desarrollo un proyecto intento seguir algunos principios:
 * Escribir componentes reutilizables cuando es posible.
 * Priorizar una buena experiencia de usuario.
 * Diseñar interfaces modernas y funcionales.
-* Aprender algo nuevo en cada proyecto.
-
 ---
 
 # 📌 Qué encontrarás en este perfil
@@ -104,7 +98,6 @@ Entre ellos podrás encontrar:
 
 * Landing Pages
 * Aplicaciones Web
-* Juegos desarrollados con JavaScript
 * Interfaces modernas
 * Experimentos con nuevas tecnologías
 * Proyectos para seguir aprendiendo
@@ -113,22 +106,8 @@ Entre ellos podrás encontrar:
 
 # 🎯 Objetivos
 
-Mi objetivo es seguir creciendo como desarrollador Frontend y, a futuro, convertirme en desarrollador Full Stack.
+Mi objetivo es seguir creciendo como desarrollador Frontend y, a futuro, convertirme en desarrollador Muy completo.
 
 Quiero aprender nuevas herramientas, participar en proyectos más grandes y desarrollar aplicaciones cada vez más completas.
 
 ---
-
-# 🤝 Filosofía
-
-Creo que la programación es un aprendizaje continuo.
-
-Cada proyecto representa una oportunidad para mejorar, descubrir nuevas soluciones y escribir un código mejor que el anterior.
-
-No busco únicamente que las aplicaciones funcionen, sino que también sean fáciles de mantener, rápidas y agradables para el usuario.
-
----
-
-# ⭐ Gracias por visitar mi perfil
-
-Si alguno de mis proyectos te resulta interesante o querés intercambiar ideas sobre desarrollo web, siempre estoy abierto a aprender, recibir sugerencias y seguir mejorando.
